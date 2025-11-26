@@ -1,0 +1,5 @@
+
+> capital-gains@1.0.0 start
+> node src/cli/index.js
+
+[{"tax":0},{"tax":0},{"tax":0}]

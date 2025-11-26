@@ -1,0 +1,6 @@
+export const CAPITAL_GAINS_TAX_RATE = 0.2;
+export const CAPITAL_GAINS_EXEMPTION_THRESHOLD = 20000;
+export const OPERATION = {
+	BUY: 'BUY',
+	SELL: 'SELL',
+};
